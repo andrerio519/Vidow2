@@ -1,9 +1,6 @@
 # 🎥 Video Downloader Pro
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://opensource.org/licenses/MIT)
-[![Chrome](https://img.shields.io/badge/Chrome-Compatible-green.svg)](https://www.google.com/chrome/)
-[![Opera](https://img.shields.io/badge/Opera-Compatible-red.svg)](https://www.opera.com/)
-[![Edge](https://img.shields.io/badge/Edge-Compatible-blue.svg)](https://www.microsoft.com/edge)
+
 
 Ekstensi browser modern untuk mendeteksi dan mendownload video streaming dari halaman web dengan mudah. Mendukung berbagai format video termasuk MP4, WebM, M3U8, dan banyak lagi!
 
@@ -26,7 +23,7 @@ Ekstensi browser modern untuk mendeteksi dan mendownload video streaming dari ha
 
 1. **Download atau Clone Repository**
    ```bash
-   git clone https://github.com/yourusername/video-downloader-pro.git
+   git clone https://github.com/andrerio519/Vidow2.git
    cd video-downloader-pro
    ```
 
